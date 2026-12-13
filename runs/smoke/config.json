@@ -1,0 +1,73 @@
+{
+  "name": "smoke",
+  "rules": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "width": 32,
+  "steps": 30,
+  "boundary": "periodic",
+  "init_density": 0.5,
+  "train_ics": 4,
+  "val_ics": 2,
+  "test_ics": 2,
+  "holdout_fraction": 0.25,
+  "seed": 0,
+  "outdir": "runs/smoke",
+  "contexts": [
+    1,
+    0
+  ],
+  "model": {
+    "hidden": 32,
+    "layers": 2,
+    "dropout": 0.1,
+    "epochs": 5,
+    "batch_size": 512,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "sample_budget": 5000
+  },
+  "macro_history": 4,
+  "macro_alpha": 1.0,
+  "macro_tol": 0.12,
+  "macro_density_tol": 0.05,
+  "fidelity_rules": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fidelity_thresholds": [
+    0.0,
+    0.05,
+    0.2,
+    0.7
+  ],
+  "fidelity_mc_samples": 8,
+  "fidelity_ics": 2,
+  "fidelity_context": 0,
+  "damage_width": 48,
+  "damage_steps": 40,
+  "damage_samples": 4,
+  "make_plots": true,
+  "save_trajectories": false
+}

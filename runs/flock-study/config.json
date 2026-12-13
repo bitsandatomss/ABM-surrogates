@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "repeats": 10,
+  "agents": 80,
+  "steps": 40,
+  "pool": 300,
+  "initial": 24,
+  "batch": 12,
+  "rounds": 4,
+  "calibration": 49,
+  "test": 80,
+  "trees": 64,
+  "coverage": 0.9
+}

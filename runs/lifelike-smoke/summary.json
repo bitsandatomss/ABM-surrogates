@@ -1,0 +1,42 @@
+[
+  {
+    "rule": "life",
+    "spec": "B3/S23",
+    "final_density": 0.2282986111111111,
+    "mean_activity": 0.24768518518518526,
+    "final_components": 0.0720486111111111,
+    "final_block_entropy": 0.550618355814388
+  },
+  {
+    "rule": "highlife",
+    "spec": "B36/S23",
+    "final_density": 0.2890625,
+    "mean_activity": 0.30468750000000006,
+    "final_components": 0.08506944444444445,
+    "final_block_entropy": 0.6014765367081263
+  },
+  {
+    "rule": "seeds",
+    "spec": "B2/S",
+    "final_density": 0.20225694444444445,
+    "mean_activity": 0.42281539351851855,
+    "final_components": 0.09722222222222221,
+    "final_block_entropy": 0.5022853670057643
+  },
+  {
+    "rule": "daynight",
+    "spec": "B3678/S34678",
+    "final_density": 0.30208333333333337,
+    "mean_activity": 0.27047164351851855,
+    "final_components": 0.06163194444444444,
+    "final_block_entropy": 0.6185818853307821
+  },
+  {
+    "rule": "maze",
+    "spec": "B3/S12345",
+    "final_density": 0.5520833333333334,
+    "mean_activity": 0.0607638888888889,
+    "final_components": 0.04947916666666667,
+    "final_block_entropy": 0.4295455023844935
+  }
+]

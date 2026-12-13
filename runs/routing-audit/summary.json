@@ -1,0 +1,21 @@
+{
+  "study": "C:\\Users\\aacer\\Documents\\surrogate-ABM\\runs\\flock-study",
+  "audit": true,
+  "calls": 1000,
+  "cases_per_batch": 100,
+  "budget_per_batch": 20,
+  "seed": 2026,
+  "repeat": null,
+  "source": null,
+  "training_per_model": 72,
+  "risk_examples_per_model": 49,
+  "mean_gain": 0.0038076015609754058,
+  "bootstrap95": [
+    0.0017059594344226016,
+    0.006690570919513299
+  ],
+  "routed_mae": 0.08908062674292477,
+  "uniform_mae": 0.09288822830390017,
+  "hindsight_mae": 0.07554089714488171,
+  "wins": 9
+}

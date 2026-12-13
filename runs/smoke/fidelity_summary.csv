@@ -1,0 +1,9 @@
+rule,seen,min_exact_fraction_for_99pct,accuracy_at_10pct_budget
+0,True,0.0,1.0
+1,True,1.0,0.5625
+2,False,1.0,0.875
+3,False,1.0,0.578125
+4,True,1.0,0.8125
+5,True,1.0,0.5546875
+6,True,1.0,0.8364583333333333
+7,True,1.0,0.5479166666666667

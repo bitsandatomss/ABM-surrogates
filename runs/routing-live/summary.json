@@ -1,0 +1,12 @@
+{
+  "study": "C:\\Users\\aacer\\Documents\\surrogate-ABM\\runs\\flock-study",
+  "audit": false,
+  "calls": 20,
+  "cases_per_batch": 100,
+  "budget_per_batch": 20,
+  "seed": 2026,
+  "repeat": 0,
+  "source": null,
+  "training_per_model": 72,
+  "risk_examples_per_model": 49
+}

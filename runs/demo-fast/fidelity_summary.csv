@@ -1,0 +1,7 @@
+rule,seen,min_exact_fraction_for_99pct,strategy_at_99pct,accuracy_at_10pct_budget,strategy_at_10pct
+18,True,1.0,threshold,0.7678472222222221,budget_uncertainty
+22,True,1.0,threshold,0.6829166666666667,budget_random
+30,True,1.0,threshold,0.5496875,budget_random
+45,True,1.0,threshold,0.548125,budget_random
+54,True,1.0,threshold,0.6111458333333334,budget_uncertainty
+60,True,1.0,threshold,0.5493750000000001,budget_uncertainty

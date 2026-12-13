@@ -1,0 +1,353 @@
+{
+  "config": {
+    "name": "smoke",
+    "rules": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "width": 32,
+    "steps": 30,
+    "boundary": "periodic",
+    "init_density": 0.5,
+    "train_ics": 4,
+    "val_ics": 2,
+    "test_ics": 2,
+    "holdout_fraction": 0.25,
+    "seed": 0,
+    "outdir": "runs/smoke",
+    "contexts": [
+      1,
+      0
+    ],
+    "model": {
+      "hidden": 32,
+      "layers": 2,
+      "dropout": 0.1,
+      "epochs": 5,
+      "batch_size": 512,
+      "lr": 0.003,
+      "weight_decay": 0.0,
+      "sample_budget": 5000
+    },
+    "macro_history": 4,
+    "macro_alpha": 1.0,
+    "macro_tol": 0.12,
+    "macro_density_tol": 0.05,
+    "fidelity_rules": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fidelity_thresholds": [
+      0.0,
+      0.05,
+      0.2,
+      0.7
+    ],
+    "fidelity_mc_samples": 8,
+    "fidelity_ics": 2,
+    "fidelity_context": 0,
+    "damage_width": 48,
+    "damage_steps": 40,
+    "damage_samples": 4,
+    "make_plots": true,
+    "save_trajectories": false
+  },
+  "n_rules": 16,
+  "n_train_rules": 12,
+  "n_holdout_rules": 4,
+  "timings": {
+    "rule_features_seconds": 0.055863799999997354,
+    "trajectory_seconds": 0.014014000000088345,
+    "macro_seconds": 0.6041918000000805,
+    "fidelity_seconds": 0.5608210999998846,
+    "total_seconds": 7.42559540000002
+  },
+  "micro": [
+    {
+      "context": 0,
+      "model": "bilinear",
+      "seen": false,
+      "n": 4,
+      "median_h90": 1.0,
+      "mean_h90": 1.0,
+      "median_h50": 16.75,
+      "mean_one_step_accuracy": 0.647265625,
+      "median_final_accuracy": 0.6171875
+    },
+    {
+      "context": 0,
+      "model": "bilinear",
+      "seen": true,
+      "n": 12,
+      "median_h90": 1.0,
+      "mean_h90": 3.4583333333333335,
+      "median_h50": 15.75,
+      "mean_one_step_accuracy": 0.6613281249999999,
+      "median_final_accuracy": 0.625
+    },
+    {
+      "context": 0,
+      "model": "mlp",
+      "seen": false,
+      "n": 4,
+      "median_h90": 1.0,
+      "mean_h90": 1.0,
+      "median_h50": 23.0,
+      "mean_one_step_accuracy": 0.6766927083333334,
+      "median_final_accuracy": 0.6171875
+    },
+    {
+      "context": 0,
+      "model": "mlp",
+      "seen": true,
+      "n": 12,
+      "median_h90": 1.0,
+      "mean_h90": 4.666666666666667,
+      "median_h50": 17.0,
+      "mean_one_step_accuracy": 0.6842447916666666,
+      "median_final_accuracy": 0.5625
+    },
+    {
+      "context": 0,
+      "model": "persistence",
+      "seen": false,
+      "n": 4,
+      "median_h90": 1.0,
+      "mean_h90": 1.0,
+      "median_h50": 1.0,
+      "mean_one_step_accuracy": 0.4881510416666667,
+      "median_final_accuracy": 0.46875
+    },
+    {
+      "context": 0,
+      "model": "persistence",
+      "seen": true,
+      "n": 12,
+      "median_h90": 1.0,
+      "mean_h90": 1.0,
+      "median_h50": 9.75,
+      "mean_one_step_accuracy": 0.568359375,
+      "median_final_accuracy": 0.5625
+    },
+    {
+      "context": 1,
+      "model": "bilinear",
+      "seen": false,
+      "n": 4,
+      "median_h90": 1.25,
+      "mean_h90": 4.75,
+      "median_h50": 17.75,
+      "mean_one_step_accuracy": 0.6130208333333333,
+      "median_final_accuracy": 0.546875
+    },
+    {
+      "context": 1,
+      "model": "bilinear",
+      "seen": true,
+      "n": 12,
+      "median_h90": 8.5,
+      "mean_h90": 14.458333333333334,
+      "median_h50": 30.0,
+      "mean_one_step_accuracy": 0.8449218749999999,
+      "median_final_accuracy": 0.8515625
+    },
+    {
+      "context": 1,
+      "model": "mlp",
+      "seen": false,
+      "n": 4,
+      "median_h90": 1.0,
+      "mean_h90": 1.0,
+      "median_h50": 6.25,
+      "mean_one_step_accuracy": 0.53828125,
+      "median_final_accuracy": 0.5234375
+    },
+    {
+      "context": 1,
+      "model": "mlp",
+      "seen": true,
+      "n": 12,
+      "median_h90": 1.0,
+      "mean_h90": 5.875,
+      "median_h50": 26.0,
+      "mean_one_step_accuracy": 0.7043402777777779,
+      "median_final_accuracy": 0.6328125
+    },
+    {
+      "context": 1,
+      "model": "persistence",
+      "seen": false,
+      "n": 4,
+      "median_h90": 1.0,
+      "mean_h90": 1.0,
+      "median_h50": 1.0,
+      "mean_one_step_accuracy": 0.4881510416666667,
+      "median_final_accuracy": 0.46875
+    },
+    {
+      "context": 1,
+      "model": "persistence",
+      "seen": true,
+      "n": 12,
+      "median_h90": 1.0,
+      "mean_h90": 1.0,
+      "median_h50": 9.75,
+      "mean_one_step_accuracy": 0.568359375,
+      "median_final_accuracy": 0.5625
+    }
+  ],
+  "correlations_partial_h90": {
+    "damage_rate": {
+      "spearman": null,
+      "p_value": null,
+      "n": 4
+    },
+    "compressibility": {
+      "spearman": null,
+      "p_value": null,
+      "n": 4
+    },
+    "anf_degree": {
+      "spearman": null,
+      "p_value": null,
+      "n": 4
+    },
+    "nonlinearity": {
+      "spearman": null,
+      "p_value": null,
+      "n": 4
+    },
+    "sensitivity": {
+      "spearman": null,
+      "p_value": null,
+      "n": 4
+    },
+    "lambda": {
+      "spearman": null,
+      "p_value": null,
+      "n": 4
+    },
+    "damage_final": {
+      "spearman": null,
+      "p_value": null,
+      "n": 4
+    }
+  },
+  "macro": [
+    {
+      "model": "macro_global",
+      "seen": false,
+      "n": 4,
+      "median_macro_horizon": 13.75,
+      "median_density_horizon": 25.75,
+      "median_macro_rmse": 0.14457836500759602,
+      "median_persistence_horizon": 5.0
+    },
+    {
+      "model": "macro_global",
+      "seen": true,
+      "n": 12,
+      "median_macro_horizon": 30.0,
+      "median_density_horizon": 30.0,
+      "median_macro_rmse": 0.035375853262613007,
+      "median_persistence_horizon": 5.0
+    },
+    {
+      "model": "macro_rule",
+      "seen": true,
+      "n": 12,
+      "median_macro_horizon": 30.0,
+      "median_density_horizon": 30.0,
+      "median_macro_rmse": 0.01272602443819993,
+      "median_persistence_horizon": 5.0
+    }
+  ],
+  "macro_vs_micro": {
+    "n_rules": 12,
+    "fraction_macro_horizon_exceeds_micro": 0.9166666666666666,
+    "median_macro_horizon": 30.0,
+    "median_micro_h90": 1.0,
+    "spearman": 0.17196754578045378
+  },
+  "fidelity": {
+    "n_rules": 8,
+    "median_min_exact_fraction_for_99pct": 1.0,
+    "median_accuracy_at_10pct_budget": 0.6953125,
+    "per_rule": [
+      {
+        "rule": 0,
+        "seen": true,
+        "min_exact_fraction_for_99pct": 0.0,
+        "accuracy_at_10pct_budget": 1.0
+      },
+      {
+        "rule": 1,
+        "seen": true,
+        "min_exact_fraction_for_99pct": 1.0,
+        "accuracy_at_10pct_budget": 0.5625
+      },
+      {
+        "rule": 2,
+        "seen": false,
+        "min_exact_fraction_for_99pct": 1.0,
+        "accuracy_at_10pct_budget": 0.875
+      },
+      {
+        "rule": 3,
+        "seen": false,
+        "min_exact_fraction_for_99pct": 1.0,
+        "accuracy_at_10pct_budget": 0.578125
+      },
+      {
+        "rule": 4,
+        "seen": true,
+        "min_exact_fraction_for_99pct": 1.0,
+        "accuracy_at_10pct_budget": 0.8125
+      },
+      {
+        "rule": 5,
+        "seen": true,
+        "min_exact_fraction_for_99pct": 1.0,
+        "accuracy_at_10pct_budget": 0.5546875
+      },
+      {
+        "rule": 6,
+        "seen": true,
+        "min_exact_fraction_for_99pct": 1.0,
+        "accuracy_at_10pct_budget": 0.8364583333333333
+      },
+      {
+        "rule": 7,
+        "seen": true,
+        "min_exact_fraction_for_99pct": 1.0,
+        "accuracy_at_10pct_budget": 0.5479166666666667
+      }
+    ]
+  },
+  "findings": [
+    "Full local observation (radius 1) reaches median h90 = 1.0 steps for the learned MLP; elementary-CA rules are recoverable from a complete neighbourhood.",
+    "Centre-only observation (radius 0) reaches median h90 = 1.0 steps; partial observability, not rule complexity alone, is the dominant limit in this testbed.",
+    "A per-rule macro surrogate beats the partial micro-surrogate's h90 on 92% of rules (median macro horizon 30.0 vs micro h90 1.0 steps).",
+    "Uncertainty-gated oracle calls achieve 99% mean accuracy with a median exact fraction of 1.000; at a 10% oracle budget the median accuracy is 0.695."
+  ]
+}

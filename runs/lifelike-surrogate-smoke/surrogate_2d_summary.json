@@ -1,0 +1,44 @@
+{
+  "train_rules": [
+    "life",
+    "highlife",
+    "seeds",
+    "daynight",
+    "maze",
+    "coral"
+  ],
+  "test_rules": [
+    "anneal",
+    "move",
+    "replicator"
+  ],
+  "train_seconds": 12.276933499999814,
+  "n_train": 49152,
+  "best_val_loss": 0.10717824846506119,
+  "results": [
+    {
+      "rule": "anneal",
+      "one_step_accuracy": 0.7802734375,
+      "h90": 1.0,
+      "final_accuracy": 0.990234375,
+      "density_horizon": 8.0,
+      "density_error": 0.0235595703125
+    },
+    {
+      "rule": "move",
+      "one_step_accuracy": 0.8505859375,
+      "h90": 1.0,
+      "final_accuracy": 0.5908203125,
+      "density_horizon": 3.0,
+      "density_error": 0.0732421875
+    },
+    {
+      "rule": "replicator",
+      "one_step_accuracy": 0.4921875,
+      "h90": 1.0,
+      "final_accuracy": 0.9482421875,
+      "density_horizon": 1.0,
+      "density_error": 0.375732421875
+    }
+  ]
+}
