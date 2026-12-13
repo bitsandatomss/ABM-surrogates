@@ -207,4 +207,4 @@ tests/
 
 ## License
 
-MIT. See `pyproject.toml`.
+Apache License 2.0. See `LICENSE` and `pyproject.toml`.
